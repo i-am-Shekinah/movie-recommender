@@ -8,6 +8,9 @@ A simple content-based movie recommendation system built with Python and Streaml
 
 (Coming soon after deployment)
 
+
+![Movie Recommender Snapshot](assets/movie-recommender.png)
+
 ---
 
 ## 📌 Project Overview
@@ -155,3 +158,4 @@ Portfolio: [https://shekinahcodes.vercel.app/](https://shekinahcodes.vercel.app/
 ## 📜 License
 
 This project is open-source and available under the MIT License.
+
